@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le ja rahe hain — Rahul Maida</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#150A20;--lime:#CBF55C}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--ink);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px;text-align:center}
+.box{max-width:34rem}
+h1{font-size:clamp(1.6rem,5vw,2.2rem);letter-spacing:-.03em;margin:0 0 10px;line-height:1.1}
+p{color:rgba(255,255,255,.72);line-height:1.55;margin:0 0 18px}
+a{display:inline-block;background:var(--lime);color:#10230A;font-weight:650;text-decoration:none;padding:13px 22px;border-radius:999px}
+code{color:rgba(255,255,255,.55);font-size:.85em;word-break:break-all}
+</style>
+<script>
+(function () {
+  var path = location.pathname + location.search + location.hash;
+  var dest = "https://study.rahulmaida.com" + path;
+  var link = document.getElementById("go");
+  document.addEventListener("DOMContentLoaded", function () {
+    document.getElementById("go").href = dest;
+    document.getElementById("path").textContent = dest;
+  });
+  location.replace(dest);
+})();
+</script>
+</head>
+<body>
+<div class="box">
+  <h1>Yeh page study site pe chala gaya hai.</h1>
+  <p>Padhai wali site ab <strong>study.rahulmaida.com</strong> pe hai. Aapko wahan bhej rahe hain.</p>
+  <a id="go" href="https://study.rahulmaida.com/">Khud khol lo</a>
+  <p style="margin-top:18px"><code id="path"></code></p>
+</div>
+</body>
+</html>
